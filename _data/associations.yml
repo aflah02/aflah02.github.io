@@ -9,6 +9,12 @@
 - organization: Peer Review
   role: Selected conference and rolling-review service
   review_venues:
+    - code: WWW
+      name: The Web Conference
+      years: "2026"
+    - code: IASEAI
+      name: The International Association for Safe & Ethical AI
+      years: "2026"
     - code: ICLR
       name: International Conference on Learning Representations
       years: "2025"
@@ -17,7 +23,7 @@
       years: "2025"
     - code: ARR
       name: ACL Rolling Review
-      years: "2024–present"
+      years: "2024–present (not all cycles)"
     - code: COLING
       name: International Conference on Computational Linguistics
       years: "2024"
