@@ -104,6 +104,8 @@
   type: main
   url: https://arxiv.org/abs/2507.14777v2
   github: https://github.com/bishwamittra/formallm
+  talk: https://www.youtube.com/watch?v=_s-U0RMnmzE
+  talk_speaker: Bishwamittra Ghosh
   description: |
     NeurIPS 2026 (Evaluations and Datasets Track) - The Fortieth Annual Conference on Neural Information Processing Systems
-    (An earlier version of this work was presented at MemFM, ICML 2025)
+    (An earlier version of this work was presented at MemFM, ICML 2025 and was titled "Rethinking Memorization Measures in LLMs: Recollection vs. Counterfactual vs. Contextual Memorization")
