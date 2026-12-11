@@ -1,0 +1,20 @@
+# Projects<i>
+# uncomment the urls if you wish to display them, and add your own URL
+
+- project: "Books, Copyright, and the Future of Foundation Models: An Empirical Study of Fiction in Pretraining"
+  role: Jaydeep Borkar*, <i>Mohammad Aflah Khan</i>*, Krishna P. Gummadi, David A. Smith, Abhilasha Ravichander
+  duration:
+  url:
+  type: main
+  is_featured: true
+  description: |
+    IASEAI 2027 - The International Association for Safe & Ethical AI (Non-Archival)
+
+- project: "When What Agents Know Differs from What Agents Are Told: Analyzing and Optimising LLMs’ Deference to Tool Outputs"
+  role: Qinyuan Wu, Mohammad Aflah Khan, Sheikh Shafayat, Seungeon Lee, Mahsa Amani, Soumi Das, Manish Gupta, Krishna P. Gummadi, Abhilasha Ravichander
+  duration:
+  url:
+  type: main
+  is_featured: true
+  description: |
+    IASEAI 2027 - The International Association for Safe & Ethical AI (Non-Archival)

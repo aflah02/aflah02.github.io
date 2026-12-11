@@ -176,6 +176,20 @@
           </div>
         </div>
 
+        <!-- 2027 Publications -->
+        {% for project in site.data.projects_2027 %}
+        <div class="resume-item publication-item" itemscope itemtype="http://schema.org/CreativeWork"
+             data-year="2027" data-type="{{ project.type }}" data-preprint="{% if project.type == 'preprint' %}true{% else %}false{% endif %}" data-featured="{% if project.is_featured %}true{% else %}false{% endif %}" data-oral="{% if project.is_oral %}true{% else %}false{% endif %}">
+          <meta itemprop="creator" content="{{ site.resume_name }}" itemtype="http://schema.org/Person" />
+          <h3 class="resume-item-title" itemprop="name">{% if project.url %}<a target="_blank"  href="{{ project.url }}" itemprop="url">{{ project.project }}</a>{% else %}{{ project.project }}{% endif %}</h3>
+          {% include paper-resources.html project=project %}
+          {% include paper-awards.html project=project %}
+          <h4 class="resume-item-details" itemprop="description">{{ project.role }}</h4>
+          <p class="resume-item-copy">{{ project.description | strip | newline_to_br }}</p>
+          
+        </div>
+        {% endfor %}
+
         <!-- 2026 Publications -->
         {% for project in site.data.projects_2026 %}
         <div class="resume-item publication-item" itemscope itemtype="http://schema.org/CreativeWork"
