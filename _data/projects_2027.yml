@@ -15,6 +15,6 @@
   duration:
   url:
   type: main
-  is_featured: true
+  is_featured: false
   description: |
     IASEAI 2027 - The International Association for Safe & Ethical AI (Non-Archival)
