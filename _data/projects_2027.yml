@@ -8,6 +8,7 @@
   type: main
   is_featured: true
   description: |
+    ICLR 2027 - The Fifteenth International Conference on Learning Representations
     IASEAI 2027 - The International Association for Safe & Ethical AI (Non-Archival)
 
 - project: "When What Agents Know Differs from What Agents Are Told: Analyzing and Optimising LLMs’ Deference to Tool Outputs"
