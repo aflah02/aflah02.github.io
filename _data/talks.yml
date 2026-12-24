@@ -1,6 +1,10 @@
 # Associations
 # comment out the urls if you do not wish to display them
 
+- title: "A Primer on Linear Attention" 
+  venue1: "Max Planck Institute for Software Systems: MPI-SWS (Internal Paper Reading Group)"
+  year1: November, 2026
+
 - title: "An Overview of AlphaFold" 
   venue1: "Max Planck Institute for Software Systems: MPI-SWS (Internal Paper Reading Group)"
   year1: February, 2026
