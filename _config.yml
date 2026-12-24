@@ -31,7 +31,7 @@ resume_contact_email:           "aflah20082@iiitd.ac.in"
 resume_header_contact_info:     "742 Evergreen Terrace, Springfield • 555-7334 • lisasimpson@youremailaddress.com"
 display_header_contact_info:    "false"
 
-resume_header_intro: "<p>Hi, I’m Aflah, a first-year PhD student at the Max Planck Institute for Software Systems. My research focuses on understanding large language models (LLMs) and rigorously evaluating their capabilities. I’m also deeply interested in the systems side of LLMs, with hands-on experience in large-scale pretraining and inference. Previously, I’ve worked on projects aimed at reducing hate speech and developing other NLP applications for social good.</p> <b>Open to LLM research internships for Summer 2027.</b>"
+resume_header_intro: "<p>Hi, I’m Aflah, a first-year PhD student at the Max Planck Institute for Software Systems advised by <a href='https://people.mpi-sws.org/~gummadi/' target='_blank' rel='noopener noreferrer'>Dr. Krishna P. Gummadi</a> and <a href='https://lasharavichander.github.io/' target='_blank' rel='noopener noreferrer'>Dr. Abhilasha Ravichander</a>. My research focuses on understanding large language models (LLMs) and rigorously evaluating their capabilities. I’m also deeply interested in the systems side of LLMs, with hands-on experience in large-scale pretraining and inference. Previously, I’ve worked on projects aimed at reducing hate speech and developing other NLP applications for social good.</p> <b>Open to LLM research internships for Summer 2027.</b>"
 
 # use "yes" to display the email contact button,
 # "no" to display an "I'm not looking for work" message,
