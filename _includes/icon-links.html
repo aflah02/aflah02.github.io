@@ -63,6 +63,11 @@
   <li class="icon-link-item"><a target="_blank"  href="{{ site.resume_social_links.resume_semanticscholar_url }}" class="icon-link" itemprop="sameAs" title="Semantic Scholar">{% include icons/icon-semanticscholar.html %}</a></li>
   {% endif %}
 
+  <!-- alphaXiv link -->
+  {% if site.resume_social_links.resume_alphaxiv_url %}
+  <li class="icon-link-item"><a target="_blank" rel="noopener noreferrer" href="{{ site.resume_social_links.resume_alphaxiv_url }}" class="icon-link" itemprop="sameAs" title="alphaXiv" aria-label="alphaXiv">{% include icons/icon-alphaxiv.html %}</a></li>
+  {% endif %}
+
   <!-- Website link -->
   {% if site.resume_social_links.resume_website_url %}
   <li class="icon-link-item"><a target="_blank"  href="{{ site.resume_social_links.resume_website_url }}" class="icon-link" itemprop="url" title="Website">{% include icons/icon-website.html %}</a></li>
