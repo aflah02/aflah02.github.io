@@ -87,22 +87,21 @@ body {
   .icon-link {
     background: transparent;
     border: 1px solid #d7dad8;
-    color: #555b5d;
+    color: $accent;
     height: 2.15rem;
     width: 2.15rem;
 
     &:hover {
-      background: #1d2021;
-      border-color: #1d2021;
-      color: #fff;
+      background: #f0f1ef;
+      border-color: #858b88;
+      color: $accent-dark;
       transform: none;
     }
 
-    svg * { fill: currentColor !important; }
-
-    .icon-youtube-play { fill: #fafaf8 !important; }
-
-    &:hover .icon-youtube-play { fill: #1d2021 !important; }
+    svg {
+      max-height: 1.625rem;
+      max-width: 1.625rem;
+    }
   }
 }
 
@@ -307,12 +306,6 @@ body {
       background: #f0f1ef;
       color: #222526;
     }
-  }
-
-  img.hf-logo,
-  img.wandb-logo {
-    filter: grayscale(1);
-    opacity: .68;
   }
 
   .paper-resource-press {
