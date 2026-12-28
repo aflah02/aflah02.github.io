@@ -186,8 +186,6 @@ $navy: #132d36;
       color: #fff;
       transform: translateY(-2px);
     }
-
-    .icon path { fill: currentColor; }
   }
 
   .icon { height: 1.25rem; width: 1.25rem; }
@@ -450,7 +448,7 @@ $navy: #132d36;
     img.hf-logo,
     img.wandb-logo { height: 1.1rem; width: 1.1rem; }
 
-    svg path { fill: currentColor; }
+    svg { color: $accent; }
   }
 
   .paper-resource-press {
